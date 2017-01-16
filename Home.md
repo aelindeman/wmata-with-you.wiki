@@ -1,3 +1,3 @@
-- [Contributing](../Contributing)
-- [Testing](../Testing)
-- [Building](../Building)
+- [Contributing](https://github.com/aelindeman/wmata-with-you/wiki/Contributing)
+- [Testing](https://github.com/aelindeman/wmata-with-you/wiki/Testing)
+- [Building](https://github.com/aelindeman/wmata-with-you/wiki/Building)

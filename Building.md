@@ -16,6 +16,8 @@ Contingency plan for when Fitbit inevitably shuts down CloudPebble:
   * pebble-tool 4.2.1 might not be able to install a version newer than 3.14, YMMV
   * Hopefully the servers from which the SDK is retrieved don't ever go down...
 3. (optional) Run `npm install --only=dev` and `npm test` if you modified any code and want to test stuff
+3. Copy in your WMATA API key into `src/urls.js`
+  * **You will need your own key from <http://developer.wmata.com/>**
 4. Clone down [pebble.js](https://github.com/pebble/pebblejs) into a subfolder in the WMATA With You working directory
 5. Merge WMATA With You into pebble.js:
 

@@ -1,1 +1,3 @@
-Welcome to the wmata-with-you wiki!
+- [Contributing](../Contributing)
+- [Testing](../Testing)
+- [Building](../Building)
